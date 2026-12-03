@@ -95,3 +95,11 @@ CS161 Final Presentation.pdf
 [Project Proposal](https://docs.google.com/document/d/1CfKHIYFAo_kIuw2GRDKU1K3nqRkEbX4AUUhC-h3T8UA/edit?tab=t.0)
 
 [Final Presentation](https://docs.google.com/presentation/d/1KoMceCInZA6d8JSCJ36G7yqRkAo15_hkZYadB5nSs3A/edit?usp=sharing)
+
+
+
+## References
+Compton, W. M., et al. (2014). Unemployment and substance outcomes in the United States 2002–2010. Drug and alcohol dependence, 142, 350-353.
+DiMaggio, A. (2020). Rebellion in America: citizen uprisings, the news media, and the politics of plutocracy. Routledge.
+Maira, S. M. (2016). The 9/11 generation: Youth, rights, and solidarity in the war on terror. NYU Press. 
+Zaretsky, N. (2009). Feminists of the 1960s and 1970s. Women's Rights: People and Perspectives: People and Perspectives, 191-206.
