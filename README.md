@@ -22,7 +22,7 @@ This CS161 project seeks to analyze Billboard Top 100 data from two different da
 - Contains analysis on: musical keys, BPM, and instruments used on songs.
 
 
-## File Organization
+## Included Files
 
 izzy_lyric_topic.ipynb
 - Created by Izzy
@@ -44,12 +44,14 @@ machinelearning.ipynb
 - Created by Derec
 - Tackling machine learning model
 
-data/billboard.csv
-data/top_100.csv
+data/billboard.csv & data/top_100.csv
 - CSV files containing all of our data, more documentation below
 
 weeks_at-number_one_test_predictions.csv
 - CSV file containing our machine learning model outputs
+
+CS161 Final Presentation.pdf
+- The slideshow for our final presentation
 
 ## Credits
 
@@ -71,7 +73,7 @@ weeks_at-number_one_test_predictions.csv
 [Historic Billboard Hot 100 Data](https://github.com/mhollingshead/billboard-hot-100)
 - Data on all songs from the Billboard Hot 100. Columns of interest: title, artist, ranking, previous ranking, best ranking, weeks on chart.
 - August 4, 1958 (first Billboard Hot 100) through present.
-- Compiled by Michael Hollingshead.
+- Compiled by Michael Hollingshead, sourced from GitHub.
 
 
 ## Reflection
